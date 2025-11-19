@@ -1,0 +1,39 @@
+body{
+    background-color: rgb(233, 188, 188);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.box{
+    border: 2px solid black;
+    padding: 20px;
+    background-color: rgb(179, 179, 255);
+    text-align: center;
+    width: 300px;
+    margin: auto;
+}
+.box2{
+    color: brown;
+    background-color: aqua;
+    padding: 20px 20px 25px 25px;
+    margin: 20px 20px 25px 25px;
+    width: 350px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 5px 5px grey;
+}
+.bt{
+    background-color: rgb(17, 83, 34);
+    padding: 20px;
+}
+ .btn{
+    background-color: green;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+ }
+    .btn:hover{
+        background-color: rgb(203, 214, 203);
+        response: pointer;
+        transition: 1s;
+    } 

@@ -1,0 +1,121 @@
+.box1{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    transform: rotate(180deg);
+}
+.box2{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    /* transform: translate(100px, 50px); */
+}
+.box3{
+    height: 100px;
+    width: 100px;
+    background-color: orANGE;
+    animation: pulse 2s ease-in;
+    animation-delay: 3s;
+}
+
+@keyframes pulse {
+    0% {transform: scale(0.7);}
+    50% {transform: scale(1.2);}
+    100% {transform: scale(1);}
+}
+
+   
+
+.box3:hover{
+    transform: translatex(50px);
+    transition: 2s;
+    background-color: brown;
+    border-radius: 100px;
+   
+}
+
+.words p{ 
+    position: absolute;
+    opacity:0;
+}
+
+.container{
+    
+
+}
+p{animation:changewords 10s infinite;
+font-family: Arial, Helvetica, sans-serif;
+background-color: black;
+color: white;
+padding: 10px 10px;
+border-radius: 10px;
+}
+
+
+.words p:nth-child(1){
+    animation-delay: 0s;
+}
+
+.words p:nth-child(2){
+    animation-delay: 2s;
+}
+
+
+.words p:nth-child(3){
+    animation-delay: 4s;
+}
+
+.words p:nth-child(4){
+    animation-delay: 6s;
+}
+
+.words p:nth-child(5){
+    animation-delay: 8s;
+}
+@keyframes changewords { 
+    0%{opacity: 0; transform: translatey(10px);}
+    10%{opacity: 1; transform: translatey(0px);}
+    25%{opacity:0;}
+    35%{opacity:0; transform: translatey(-10px);}
+    100%{opacity:0;}
+}
+
+.flip-card{
+    width: 150px;
+    height: 100px;
+    perspective: 1000px;
+}
+.flip-inner{
+    width: 100%;
+    height: 100%;
+    transition: transform 1s;
+    transform-style: preserve-3d;
+    
+}
+.flip-card:hover .flip-inner{ 
+    transform: rotatey(180deg);
+}
+.front, .black{
+    backface-visibility: hidden;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;v 
+    font-weight: bold;
+    font-size:20px;
+}
+
+.front{
+    background-color: blue;
+}
+.black{
+    background-color: yellow;
+    transform: rotatey(180deg);
+}
+.track{
+    width:100%;
+    height: 100%;
+    background-color: blueviolet;
+}
